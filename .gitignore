@@ -1,0 +1,12 @@
+# Ignore sensitive Firebase configuration and credentials
+firebase-config.js
+config.js
+.env
+.env.*
+*.log
+
+# Ignore OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
